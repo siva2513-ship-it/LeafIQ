@@ -1,0 +1,47 @@
+# Default text normalization (consistent LF line endings for cross-platform tooling)
+* text=auto eol=lf
+
+# Windows scripts keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Source & documentation text files
+*.md text
+*.ts text
+*.tsx text
+*.js text
+*.jsx text
+*.json text
+*.py text
+*.yml text
+*.yaml text
+*.toml text
+*.txt text
+.gitignore text
+.gitattributes text
+.editorconfig text
+
+# Binary files (prevent Git line-ending conversion or diff corruption)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.apk binary
+*.aab binary
+*.pkl binary
+*.pt binary
+*.pth binary
+*.onnx binary
+*.h5 binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.pdf binary

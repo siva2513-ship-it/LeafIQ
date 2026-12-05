@@ -1,0 +1,35 @@
+# EditorConfig helps maintain consistent coding styles across editors and IDEs
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# TypeScript, JavaScript, JSON, YAML, and frontend config files (2 spaces)
+[*.{js,jsx,ts,tsx,mjs,cjs,json,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# Python files (PEP 8: 4 spaces)
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 100
+
+# Markdown: preserve deliberate trailing two-space line breaks
+[*.md]
+trim_trailing_whitespace = false
+indent_size = 2
+
+# Windows batch and PowerShell scripts
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+indent_size = 4
+
+# Makefiles require literal tabs
+[Makefile]
+indent_style = tab
